@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wikipedia Header Clone</title>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.wiki-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+/* Left part */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.left img {
+  width: 45px;
+  height: auto;
+}
+
+.title h1 {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.title span {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Right part */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.right .icon {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.right a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #3366cc;
+}
+.vector{
+    color: #3366cc;
+}
+.container{
+  /* border: 2px solid black; */
+  height: 300vh;
+  width: 100vw;
+}
+.child1{
+  
+  height: 150vh;
+  width: 30vh;
+  float: right;
+  /* margin-right: 5%; */
+  /* border-bottom: 1px solid black; */
+ 
+  
+  
+}
+.child1 h3{
+  border-bottom: 2px solid #eaecf0;
+  
+}
+.child1 p{
+  
+  border-bottom: 2px solid #eaecf0;
+  
+}
+.child1 h4{
+  border-bottom: 2px solid #eaecf0;
+  
+}
+.child1 h5{
+  border-bottom: 2px solid #eaecf0;
+  
+
+}
+.child2{
+  /* border: 2px solid black; */
+  height: 150vh;
+  width: 72vw;
+margin-left: 10%;
+}
+.child2 h1{
+  border-bottom: 2px solid #eaecf0;
+/* margin-right: 5%; */
+
+}
+.pea1{
+  float: right;
+  margin-top: 0%;
+  border-bottom: 2px solid #eaecf0;
+  
+  
+}
+.art1{
+  border-bottom: 2px solid #eaecf0;
+
+  
+}
+.image1{
+  border: 2px solid black;
+  height: 850px;
+  width: 300px;
+  float: right;
+}
+.peacock1{
+  border: 2px solid black;
+  height: 100px;
+  width: 280px;
+  margin-top: 2%;
+  margin-left: 2%;
+  margin-right: 2%;
+  background-color: wheat;
+
+  peacock3 p a{
+    text-decoration: none;
+  }
+
+}
+.peacock2{
+  justify-items: center;
+}
+.peacock3{
+  margin-left: 3%;
+  margin-top: 2%;
+  text-decoration: none;
+  
+}
+.sci{
+  border: 1px solid black;
+  height: 30px;
+  width: 290px;
+  margin-left: 1%;
+  margin-top: 1%;
+  background-color: wheat;
+
+}
+.sci a{
+margin-left: 15%;
+}
+.order{
+  margin-left: 10%;
+}
+.peacock4{
+  height: 30px;
+  width: 290px;
+  border: 2px solid black;
+  margin-left: 1%;
+  margin-top: 2%;
+  background-color: wheat;
+}
+.peacock4 h3{
+  margin-left: 15%;
+}
+.pea5{
+  margin-left: 5%;
+  margin-top: 2%;
+}
+.pea2{
+  border: 2px solid black;
+  height: 25px;
+  width: 290px;
+  margin-top: 15%;
+  background-color: wheat;
+  margin-left: 1%;
+  
+}
+.rio{
+  margin-left: 3%;
+  margin-top: 2%;
+}
+.halfc{
+  /* border: 2px solid black; */
+  height: 850px;
+  width: 560px;
+  margin-top: 3%;
+
+}
+.underheader h4{
+  border-bottom: 3px solid #eaecf0;
+
+  
+}
+.ba7 h3{
+  border-bottom: 3px solid #eaecf0;
+ 
+}
+ p a{
+  text-decoration: none;
+}
+.ba3 h3{
+  border-bottom: 3px solid #eaecf0;
+
+}
+.ga1{
+  
+  margin-right: 4%;
+}
+.ga2{
+  margin-top: 10%;
+  border: 2px solid wheat;
+
+}
+.ga3{
+    border: 2px solid wheat;
+
+
+}
+.ga4{
+  border: 2px solid wheat;
+margin-top: 3%;
+ 
+}
+.ga5{
+  border: 2px solid wheat;
+margin-top: 3%;
+ 
+
+}
+
+</style>
+</head>
+<body>
+  
+  <header class="wiki-header">
+    
+    <div class="left">
+      <div class="menu">&#9776;</div> 
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Wikipedia Logo">
+      <div class="title">
+        <h1>WIKIPEDIA</h1>
+        <span>The Free Encyclopedia</span>
+      </div>
+    </div>
+
+    
+    <div class="right">
+      <span class="icon">🔍</span>
+      <span class="icon">∞</span>
+      <a href="#">Donate</a>
+      <a href="#">Create account</a>
+      <a href="#">Log in</a>
+      <span class="icon">⋮</span>
+    </div>
+    </header>
+
+
+    
+</div>
+<div class="container">
+  <div class="child1">
+    <h3>Appearance 
+    <button>Hide</button><br>
+
+  </h3>
+  <p>text</p>
+  <div>
+    <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">small</label>
+  </div><br>
+  <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">standard</label>
+  <div><br>
+     <input type="radio" id="large" name="drone" value="standard" >
+    <label for="standard">Large</label>
+  </div><br>
+  <h4>Width</h4>
+  <div>
+    <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">small</label>
+  </div><br>
+  <div>
+    <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">standard</label>
+
+
+  </div><br>
+  <div>
+    <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">Large</label>
+
+
+  </div><br>
+  <h5>color</h5>
+  <div>
+    <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">Black</label>
+  </div><br>
+  <div>
+    <input type="radio" id="small" name="drone" value="small" >
+    <label for="small">Blue</label>
+  </div><br>
+
+
+
+
+  </div>
+  <div class="child2">
+    <h1>Peafowl</h1>
+   <div class="art1">
+    <a href="#">article</a>
+    <a href="#">Talk</a>
+    <div class="pea1">
+    <a href="#">Read</a>
+    <a href="#">Edit</a>
+    <a href="#">view history</a>
+    <a href="#">Tools</a>
+   </div>
+   </div><br>
+   <div class="container2">
+    <div>
+      <p>"Peacock" redirects here. For the <a href="#">peacocks(streaming service)</a>,. For other uses, see <a href="#">peacocks(disambiguation)</a>.</p>
+    </div><br>
+    <div>
+      <p>Peafowl is a common name for two bird species of the genus <a href="#">pavo</a> and one species of the closely related genus <a href="#">afropavo</a> within the tribe <a href="#">pavoni</a> of the family Phasianidae (the pheasants and their allies). Male peafowl are referred to as peacocks, and female peafowl are referred to as <a href="#">peahens</a>.</p>
+ </div>
+   
+    
+    <div class="image1">
+      <div class="peacock1">
+       <div class="peacock2">
+        <h4>peafowl</h4>
+        <p>Temporal range: 3–0 <a href="">Ma</a> </p>
+        <p>Late <a href="">Pliocene</a> – present</p>
+       </div>
+
+      </div>
+      <div class="peacock3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Peacock_Plumage.jpg/500px-Peacock_Plumage.jpg" alt="peacockimg" width="280">
+        <p><a href="#">Indian peacock</a> displaying his train</p>
+      </div>
+      <div class="sci">
+        <a href="">scientific classificiation</a>
+
+      </div>
+      <div class="order">
+        <div>
+          <ul>
+            <li>Kingdom:		 <a href="">Animalia</a></li>
+           <li>Phylum:	  <a href="">Chordata</a></li>
+            <li>Class:	<a href="">Aves</a></li>
+
+            <li>Phylum:	 Chordata</li>
+            <li>Phylum:	  Chordata</li>
+            <li>Phylum:	Chordata</li>
+          </ul>
+        </div>
+      </div>
+      <div class="peacock4">
+        <div>
+     <h3>Groups included</h3>
+
+        </div>
+        <div class="pea5">
+          <ul>
+            <li><a href="">Pavo</a></li>
+            <li><a href="">Afropavo</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pea2">
+        <div>
+          <p>Cladistically included 
+</p>
+
+        </div>
+        
+     <div class="rio">
+      <ul>
+        <li>
+          <a href="">Rheinardia</a>
+
+        </li>
+        <li><a href="">Argusianus</a></li>
+      </ul>
+      </div><br>
+      <div class="ga1">
+        <div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/The_Magnificent_Peafowl.jpg/500px-The_Magnificent_Peafowl.jpg" alt="" width="290px">
+          <p>A peacock spreading his tail, displaying his plumage</p>
+        </div>
+      </div><br>
+      <div class="ga2">
+        <div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Female_Pefowl_001.jpg/500px-Female_Pefowl_001.jpg" alt="" width="280px">
+          <p>Peahen</p>
+        </div>
+      </div><br>
+     <div class="ga3">
+      <div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Eggs_of_Peafowl_at_Aravath_Kasaragod.jpg/500px-Eggs_of_Peafowl_at_Aravath_Kasaragod.jpg" alt="" width="270px">
+        <p>Peafowl eggs</p>
+      </div>
+     </div>
+     <div class="ga4">
+      <div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Baby_Peacock_%2818131813108%29.jpg/500px-Baby_Peacock_%2818131813108%29.jpg" alt="" width="270px"></div>
+      <p>Peachick</p>
+     </div>
+    
+    <div class="ga5">
+      <div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Peacock-JS.jpg/500px-Peacock-JS.jpg" alt="" width="270px"></div>
+      <p>Head of adult peacock</p>
+    </div>
+   
+      </div>
+    </div>
+    
+    </div>
+    <div class="halfc">
+      <div>
+        <p>The two Asiatic species are the blue or <a href="">Indian peafowl</a> originally from the <a href="">Indian subcontinent</a>, and the <a href="">green peafowl</a> from Southeast Asia. The third peafowl species, the <a href="">Congo peafowl</a>, is native only to the <a href="">Congo Basin</a>. Male peafowl are known for their piercing calls and their extravagant plumage. The latter is especially prominent in the Asiatic species, which have an eye-spotted "tail" or "train" of <a href="">covert feathers</a>, which they display as part of a <a href="">courtship</a> ritual.
+
+</p><br>
+<p>The functions of the elaborate <a href="">iridescent</a> coloration and large "train" of peacocks have been the subject of extensive scientific debate. <a href="">Charles Darwin</a> suggested that they served to attract females, and the showy features of the males had evolved by sexual selection. More recently, <a href="">Amotz Zahavi</a> proposed in his <a href="">handicap principle</a> that these features <a href="">acted as honest</a> signals of the males' fitness, since less-fit males would be disadvantaged by the difficulty of surviving with such large and conspicuous structures.
+
+</p>
+<div class="underheader">
+  <div><br>
+    <h4>Description</h4>
+  </div>
+  <div class="pea7">
+  <div>
+    <p>The Indian peacock (Pavo cristatus) has iridescent blue and green plumage, mostly metal-like blue and green. In both species, females are a little smaller than males in terms of weight and wingspan, but males are significantly longer due to the "tail", also known as a "train".[1] The peacock train consists not of tail quill feathers but highly elongated upper tail coverts. These feathers are marked with eyespots, best seen when a peacock fans his tail. All species have a crest atop the head. The Indian peahen has a mixture of dull grey, brown, and green in her plumage. The female also displays her plumage to ward off female competition or signal danger to her young.
+
+</p>
+  </div><br>
+  <div>
+    Male <a href="">green peafowls</a> (Pavo muticus) have green and bronze or gold plumage, and black wings with a sheen of blue. Unlike Indian peafowl, the green peahen is similar to the male, but has shorter upper tail coverts, a more coppery neck, and overall less iridescence. Both males and females have spurs.[2][page needed]
+  </div>
+  </div><br>
+  <div>
+    The <a href="">Congo peacock</a> (Afropavo congensis) male does not display his covert feathers, but uses his actual tail feathers during courtship displays. These feathers are much shorter than those of the Indian and green species, and the ocelli are much less pronounced. Females of the Indian and African species are dull grey and/or brown.
+
+Chicks of both sexes in all the species are cryptically colored. They vary between yellow and tawny, usually with patches of darker brown or light tan and "dirty white" ivory.
+
+Mature peahens have been recorded as suddenly growing typically male peacock plumage and making male calls.[3] Research has suggested that changes in mature birds are due to a lack of estrogen from old or damaged ovaries, and that male plumage and calls are the default unless hormonally suppressed.[4]
+  </div>
+</div><br>
+<div class="ba7">
+  <div><h3>Iridescence and structural coloration</h3>
+    <p>Further information: <a href="">Iridescence</a> and <a href="">Structural colouration</a>
+As with many birds, vibrant iridescent plumage colors are not primarily <a href="">pigments</a>, but <a href="">structural coloration</a>. Optical <a href="">interference/a> of <a href="">Bragg reflections</a>, from regular, periodic nanostructures of the barbules (fiber-like components) of the feathers, produce the peacock's colors.[5] Slight changes to the spacing of the barbules result in different colors. Brown feathers are a mixture of red and blue: one color is created by the <a href="">periodic structure </a>and the other is created by a Fabry–Pérot interference peak from reflections from the outer and inner boundaries. Color derived from physical structure rather than pigment can vary with viewing angle, causing iridescence. <a href="">[6]</a>
+
+</p>
+
+
+</div>
+</div><br>
+<div class="ba3">
+  <div>
+ <h3>Courtship
+</h3>
+<p>Most commonly, during a courtship display, the visiting peahen will stop directly in front of the peacock, thus providing her with the ability to assess the male at 90° to the surface of the feather. Then, the male will turn and display his feathers about 45° to the right of the sun's azimuth which allows the sunlight to accentuate the iridescence of his train. If the female chooses to interact with the male, he will then turn to face her and shiver his train so as to begin the mating process.[7]
+
+</p>
+  </div>
+</div><br>
+<div class="ba2">
+  <div>
+    <h4>Evolution</h4><br>
+    <h5>Sexual selection
+</h5><br>
+<p>Charles Darwin suggested in The Descent of Man and Selection in Relation to Sex that peafowl plumage may have evolved through <a href="">sexual selection</a>: <br>
+
+Many <a href="">female progenitors </a>of the peacock must, during a long line of descent, have appreciated this superiority; for they have <a href="">unconsciously</a>, by the continued preference for the most beautiful males, rendered the peacock the most <a href="">splendid</a> of living birds.
+
+</p>
+  </div>
+</div><br>
+<div class="ba1">
+  <div>
+    <h3>Aposematism and natural selection</h3><br>
+    <p>It has been suggested that a peacock's train, loud call, and fearless behavior have been formed by natural selection (with or without sexual selection too), and served as an aposematic display to intimidate predators and rivals.[8][9] This hypothesis is designed to explain Takahashi's observations that in Japan, neither reproductive success nor physical condition correlate with the train's length, symmetry or number of <a href="">eyespots</a>.[10]
+
+</p>
+  </div>
+</div><br>
+<div class="sa1">
+  <div>
+    <h3>Female choice</h3>
+    <p>See also: <a href="">Mate choice
+</a><br>Multiple hypotheses involving female choice have been posited. One hypothesis is that females choose mates with good genes. Males with more exaggerated secondary sexual characteristics, such as bigger, brighter peacock trains, tend to have better genes[example needed] in the peahen's eyes.[11] These better genes directly benefit her offspring, as well as her fitness and reproductive success.
+<br>
+<p> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Peahen_in_front_of_displaying_peacock.jpg/500px-Peahen_in_front_of_displaying_peacock.jpg" alt="" width="250px" height="150px" ><br><a href="">enovation</a>involving female choice have been posited. One hypothesis is that females choose mates with good genes. Males with more <a href="">exaggerated secondary</a> sexual characteristics, such as bigger, brighter peacock trains, tend to have better genes[example needed] in the peahen's eyes.[11] These better genes directly benefit her offspring, as well as her fitness and reproductive success.
+
+
+  </div>
+</div>
+
+
+
+      
+   
+   
+  </div>
+  <div class="child3"></div>
+</div>
+    
+
+        
+   
+
+</body>
+</html>
